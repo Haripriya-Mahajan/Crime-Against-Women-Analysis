@@ -1,6 +1,12 @@
 # 📊 Crime Against Women in India – Power BI Analysis
 
 ## 📌 Overview
+**Crime Against Women in India: Trends and Analysis**  
+Analysis based on NCRB data:
+- Crime Data: 2001–2021  
+- District Data: 2001–2014  
+- Justice System Data: 2001–2010
+
 This project focuses on analyzing crimes against women in India using multi-year datasets. The goal is to identify trends, highlight high-risk regions, and evaluate the effectiveness of the justice system through data visualization.
 
 An interactive Power BI dashboard is created to transform raw data into meaningful insights.
